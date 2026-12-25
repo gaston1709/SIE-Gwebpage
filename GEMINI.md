@@ -9,7 +9,7 @@
 - **No mezclar dominios:** evitar jerga de Gerber, BOM, SMT o THT dentro de `/computacion-industrial/` (excepto el enlace de retorno a Inicio).
 
 ## Formularios y Conversión
-- **Solo WhatsApp (sin EmailJS ni envío de mails):** los formularios de ambas páginas (`#formulario` y `#formulario-mayorista`) deben abrir `https://wa.me/5493516723910?text=...` con los campos armados en un mensaje legible y ofrecer enlace de respaldo en la vista de confirmación. No reintroducir `@emailjs/browser`.
+- **Solo WhatsApp (sin EmailJS ni envío de mails):** los formularios de ambas páginas (`#formulario` y `#formulario-mayorista`) deben abrir `https://wa.me/5493513564128?text=...` con los campos armados en un mensaje legible y ofrecer enlace de respaldo en la vista de confirmación. No reintroducir `@emailjs/browser`.
 
 ## Coherencia Visual y Fidelidad de Hardware
 - Mantener la pila tipográfica `--font-base` definida en `styles.css` en todas las páginas (sin Google Fonts externas en subpáginas).

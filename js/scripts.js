@@ -125,7 +125,7 @@ function initContactForm() {
             `- Detalle de la consulta: ${mensaje}`
         ].join("\n");
 
-        const waUrl = `https://wa.me/5493516723910?text=${encodeURIComponent(formattedMessage)}`;
+        const waUrl = `https://wa.me/5493513564128?text=${encodeURIComponent(formattedMessage)}`;
         if (fallbackLink) {
             fallbackLink.href = waUrl;
         }
@@ -297,7 +297,7 @@ function initWholesaleForm() {
         if (d.reqs.length) lines.push(`- Requerimientos de planta: ${d.reqs.join(", ")}`);
         if (d.detalle) lines.push(`- Detalle: ${d.detalle}`);
 
-        const waUrl = `https://wa.me/5493516723910?text=${encodeURIComponent(lines.join("\n"))}`;
+        const waUrl = `https://wa.me/5493513564128?text=${encodeURIComponent(lines.join("\n"))}`;
         if (fallbackLink) {
             fallbackLink.href = waUrl;
         }
